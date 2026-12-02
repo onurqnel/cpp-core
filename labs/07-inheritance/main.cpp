@@ -5,10 +5,10 @@ using namespace std;
 
 class Mammal
 {
-protected:
+  protected:
     string address = "N/A";
 
-public:
+  public:
     string name = "N/A";
     string species = "unknown";
     int age = 0;
@@ -17,12 +17,11 @@ public:
     int id = 0;
     bool tail = false;
 
-    Mammal()
-        : name("No Name"), age(1), appendages(4), weight(10), id(1)
+    Mammal() : name("No Name"), age(1), appendages(4), weight(10), id(1)
     {
     }
 
-    Mammal(const string& Name, const string& Species, const int Age, const int Appendages, const double Weight,
+    Mammal(const string &Name, const string &Species, const int Age, const int Appendages, const double Weight,
            const int ID, const bool Tail)
         : name(Name), species(Species), age(Age), appendages(Appendages), weight(Weight), id(ID), tail(Tail)
     {
@@ -43,20 +42,19 @@ public:
 
 class Cat final : public Mammal
 {
-public:
+  public:
     const string species = "Cat";
     bool tail = true;
     bool adopted = false;
     string breed = "Tabby";
     string favFood = "N/A";
 
-    Cat()
-        : Mammal("No Name", "Cat", 0, 4, 0, 0, true)
+    Cat() : Mammal("No Name", "Cat", 0, 4, 0, 0, true)
     {
     }
 
-    Cat(const string& Name, const int Age, const int Appendages, const double Weight, const int ID, const string& Breed,
-        const string& Food)
+    Cat(const string &Name, const int Age, const int Appendages, const double Weight, const int ID, const string &Breed,
+        const string &Food)
         : Mammal(Name, "Cat", Age, Appendages, Weight, ID, true), breed(Breed), favFood(Food)
     {
     }
@@ -68,28 +66,26 @@ public:
 
     void printInfo() override
     {
-        cout << "Hello, my name is " << name
-            << " and I am a " << age << "-year-old " << species << ".\n"
-            << "I weigh " << weight << " kg and have " << appendages << " appendages.\n"
-            << "Breed: " << breed << ", Favorite Food: " << favFood << ".\n"
-            << "Adopted: " << (adopted ? "Yes" : "No") << ", Tail: " << (tail ? "Yes" : "No") << ".\n";
+        cout << "Hello, my name is " << name << " and I am a " << age << "-year-old " << species << ".\n"
+             << "I weigh " << weight << " kg and have " << appendages << " appendages.\n"
+             << "Breed: " << breed << ", Favorite Food: " << favFood << ".\n"
+             << "Adopted: " << (adopted ? "Yes" : "No") << ", Tail: " << (tail ? "Yes" : "No") << ".\n";
     }
 };
 
 class Human final : public Mammal
 {
-public:
+  public:
     vector<string> languages;
     int height{};
     string eyeColor;
 
-    Human()
-        : Mammal("No Name", "Human", 0, 4, 0, 0, false)
+    Human() : Mammal("No Name", "Human", 0, 4, 0, 0, false)
     {
     }
 
-    Human(const string& Name, const int Age, const int Height, const string& Address, const string& EyeColor,
-          const vector<string>& Languages)
+    Human(const string &Name, const int Age, const int Height, const string &Address, const string &EyeColor,
+          const vector<string> &Languages)
         : Mammal(Name, "Human", Age, 4, 0, 0, false), languages(Languages), height(Height), eyeColor(EyeColor)
     {
         address = Address;
@@ -110,7 +106,7 @@ public:
             return;
         }
 
-        for (int i = 0; i < languages.size(); ++i)
+        for (size_t i = 0; i < languages.size(); ++i)
         {
             cout << languages[i];
             if (i < languages.size() - 1)
@@ -119,12 +115,11 @@ public:
         cout << "." << endl;
     }
 
-
     void printInfo() override
     {
         cout << "Hello, my name is " << name << " and I am " << age << " years old.\n"
-            << "I am " << height << " cm tall and have " << eyeColor << " eyes.\n"
-            << "I live at " << address << ".\n";
+             << "I am " << height << " cm tall and have " << eyeColor << " eyes.\n"
+             << "I live at " << address << ".\n";
     }
 };
 
@@ -136,7 +131,7 @@ int main()
 
     cout << endl;
 
-    Mammal* mptr = &Mittens;
+    Mammal *mptr = &Mittens;
     mptr->printInfo();
     mptr->printType();
 

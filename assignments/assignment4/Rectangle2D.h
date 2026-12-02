@@ -15,12 +15,12 @@
 class Rectangle2D
 {
     // Private member variables storing the rectangle's properties.
-    double x; // The x-coordinate of the rectangle's center.
-    double y; // The y-coordinate of the rectangle's center.
-    double width; // The width of the rectangle.
+    double x;      // The x-coordinate of the rectangle's center.
+    double y;      // The y-coordinate of the rectangle's center.
+    double width;  // The width of the rectangle.
     double height; // The height of the rectangle.
 
-public:
+  public:
     // Default constructor.
     Rectangle2D();
 

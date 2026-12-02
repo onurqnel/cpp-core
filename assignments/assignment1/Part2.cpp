@@ -1,4 +1,4 @@
-#include <iostream>  // Required for input/output operations
+#include <iostream> // Required for input/output operations
 /*
  * Onur (Honor) Onel
  * Student Number: 0865803

@@ -11,10 +11,10 @@ using namespace std;
 class student
 {
     char student_name[20] = {}; // Student's name
-    char faculty[20] = {}; // Faculty name
-    int student_num = 0; // Student's number
+    char faculty[20] = {};      // Faculty name
+    int student_num = 0;        // Student's number
 
-public:
+  public:
     // Function to read student details from the user
     void read_data()
     {

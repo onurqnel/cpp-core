@@ -22,11 +22,10 @@ int main()
     // Takes whole user input line and stores it in variable 'name'
     getline(cin, name);
 
-    //std::cout.setf(std::ios::fixed);
-    //std::cout.precision(0);
-    cout << fixed << setprecision(0) << "Hello my name is " << name << " my grade is " << grade <<
-        " and the first letter of Trent is " <<
-        letter << "\n";
+    // std::cout.setf(std::ios::fixed);
+    // std::cout.precision(0);
+    cout << fixed << setprecision(0) << "Hello my name is " << name << " my grade is " << grade
+         << " and the first letter of Trent is " << letter << "\n";
 
     for (int i = 0; i <= 10; i++)
     {
@@ -51,8 +50,7 @@ int main()
         {
             total -= num;
         }
-    }
-    while (num >= 0);
+    } while (num >= 0);
     cout << "You entered negative number, goodbye!" << endl;
     cout << "The total is: " << total;
 }

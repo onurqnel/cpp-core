@@ -6,7 +6,7 @@ using namespace std;
 
 int main()
 {
-    //vector<string> freezer = {"Chocolate", "Vanilla", "Strawberry", "Caramel", "Banana"};
+    // vector<string> freezer = {"Chocolate", "Vanilla", "Strawberry", "Caramel", "Banana"};
     vector<string> freezer;
     string flavor;
     int count = 0;
@@ -21,8 +21,7 @@ int main()
             freezer.push_back(flavor);
             count++;
         }
-    }
-    while (flavor != "done");
+    } while (flavor != "done");
 
     if (freezer.empty())
     {

@@ -1,29 +1,29 @@
-#include <iostream>
 #include <fstream>
+#include <iostream>
 #include <vector>
 /*
-* Onur (Honor) Onel
-* Student Number: 0865803
-* Student Email: onuronel@trentu.ca
-* Date: 2025-02-02
-*
-* Final Version:
-*   This program reads integers from a user-specified input file, computes
-*   the sum, average, and squares of the numbers, then writes the results to an output file.
-*
-* Data Dictionary:
-*   - inputFile: ifstream object used to read data from a file.
-*   - outputFile: ofstream object used to write data to a file.
-*   - numbers: vector to store the list of integers read from the input file.
-*   - num: integer variable used to temporarily hold each number from the input.
-*   - sum: integer variable to store the sum of the numbers.
-*   - squareSum: integer variable to store the sum of the squares of the numbers.
-*   - avg: integer variable to store the average of the numbers.
-*/
+ * Onur (Honor) Onel
+ * Student Number: 0865803
+ * Student Email: onuronel@trentu.ca
+ * Date: 2025-02-02
+ *
+ * Final Version:
+ *   This program reads integers from a user-specified input file, computes
+ *   the sum, average, and squares of the numbers, then writes the results to an output file.
+ *
+ * Data Dictionary:
+ *   - inputFile: ifstream object used to read data from a file.
+ *   - outputFile: ofstream object used to write data to a file.
+ *   - numbers: vector to store the list of integers read from the input file.
+ *   - num: integer variable used to temporarily hold each number from the input.
+ *   - sum: integer variable to store the sum of the numbers.
+ *   - squareSum: integer variable to store the sum of the squares of the numbers.
+ *   - avg: integer variable to store the average of the numbers.
+ */
 using namespace std;
 
 // Function to set up the input and output file streams
-void getStream(ifstream& inputFile, ofstream& outputFile)
+void getStream(ifstream &inputFile, ofstream &outputFile)
 {
     string fileName;
 
@@ -61,12 +61,12 @@ int main()
 
     // Declare variables
     int num = 0, sum = 0, squareSum = 0;
-    vector<int> numbers;  // Vector to store numbers
+    vector<int> numbers; // Vector to store numbers
 
     // Read numbers from the input file
     while (inputFile >> num)
     {
-        numbers.push_back(num);  // Add each number to the vector
+        numbers.push_back(num); // Add each number to the vector
     }
 
     // Check if the vector is empty
@@ -83,8 +83,8 @@ int main()
     outputFile << "The numbers are: ";
     for (int val : numbers)
     {
-        outputFile << val << " ";  // Write each number
-        sum += val;                // Calculate sum
+        outputFile << val << " "; // Write each number
+        sum += val;               // Calculate sum
     }
 
     // Write the sum to the output file
@@ -98,8 +98,8 @@ int main()
     outputFile << "\nSquares: ";
     for (int val : numbers)
     {
-        outputFile << val * val << " ";  // Write square of the number
-        squareSum += val * val;          // Add square of the number to the square sum
+        outputFile << val * val << " "; // Write square of the number
+        squareSum += val * val;         // Add square of the number to the square sum
     }
     outputFile << "\nSum of squares: " << squareSum;
 

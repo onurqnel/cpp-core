@@ -1,7 +1,7 @@
+#include <cstdlib>
+#include <fstream>
 #include <iostream>
 #include <string>
-#include <fstream>
-#include <cstdlib>
 
 using namespace std;
 
@@ -35,8 +35,7 @@ int main()
             {
                 cout << "Invalid grade. Please enter a grade between 0 and 100." << endl;
             }
-        }
-        while (grade < 0 || grade > 100);
+        } while (grade < 0 || grade > 100);
         sum += grade;
         gradeCount++;
         fileOut << name << "," << grade << endl;
