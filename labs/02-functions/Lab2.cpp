@@ -2,33 +2,37 @@
 
 using namespace std;
 
-int addTwo(int a, int b) {
-    return a + b;
-
-}
-double addTwo(double a, double b) {
+int addTwo(int a, int b)
+{
     return a + b;
 }
-int addThree(int a, int b, int c) {
+double addTwo(double a, double b)
+{
+    return a + b;
+}
+int addThree(int a, int b, int c)
+{
     return a + b + c;
 }
-int AddThreeOrLess(int a = 0, int b = 0, int c = 0) {
+int AddThreeOrLess(int a = 0, int b = 0, int c = 0)
+{
     return a + b + c;
 }
 
 void finalMessage();
 
-int main() {
+int main()
+{
     int a = 10;
     int b = 5;
-    int c = addTwo(a,b);
+    int c = addTwo(a, b);
     cout << "The value of c is: " << c << endl;
     // *** add a new variable called d and use the addThree function to set d=a+b+c
-    int d = addThree(a,b,c);
+    int d = addThree(a, b, c);
     // *** print out the value of your new variable d
     cout << "The value of d is: " << d << endl;
     // *** Now set d=a+b but use the AddThreeOrLess function. Why does this work?
-    d = AddThreeOrLess(a,b);
+    d = AddThreeOrLess(a, b);
     // *** print out the value of your newly calculated d
     cout << "The value of d is: " << d << endl;
 
@@ -43,8 +47,8 @@ int main() {
     // Why does this not work? Figure out how to solve this without moving the finalMessage function
     finalMessage();
 
-
 } // end of main
-void finalMessage() {
+void finalMessage()
+{
     std::cout << "\nThank you for using this program, hope you learned lots!";
 }

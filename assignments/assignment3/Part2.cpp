@@ -26,7 +26,7 @@ using namespace std;
 struct PersonStruct
 {
     string name; // Public by default: can be accessed or modified directly.
-    int age; // Public by default: initialized to 0 if not explicitly set.
+    int age;     // Public by default: initialized to 0 if not explicitly set.
 
     // Available publicly to display the person's details.
     void display() const
@@ -44,11 +44,13 @@ struct PersonStruct
 class PersonClass
 {
     string name; // Private by default.
-    int age; // Private by default.
+    int age;     // Private by default.
 
-public:
+  public:
     // Constructor initializes the private members.
-    PersonClass(const string& name, const int age) : name(name), age(age){}
+    PersonClass(const string &name, const int age) : name(name), age(age)
+    {
+    }
 
     // Public member function to display the person's details.
     void display() const
@@ -77,7 +79,7 @@ int main()
      */
     PersonStruct personStruct;
     personStruct.name = "Onur"; // Direct assignment is allowed.
-    personStruct.age = 30; // Direct assignment is allowed.
+    personStruct.age = 30;      // Direct assignment is allowed.
     cout << "Using structure:" << endl;
     personStruct.display(); // Calls the display() method.
 

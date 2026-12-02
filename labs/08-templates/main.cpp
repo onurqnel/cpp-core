@@ -1,8 +1,7 @@
 #include <iostream>
 using namespace std;
 
-template <typename T>
-void swapValues(T& v1, T& v2)
+template <typename T> void swapValues(T &v1, T &v2)
 {
     T temp;
     temp = v1;
@@ -10,8 +9,7 @@ void swapValues(T& v1, T& v2)
     v2 = temp;
 }
 
-template <typename T>
-void outputAnyValue(T& value)
+template <typename T> void outputAnyValue(T &value)
 {
     cout << value << endl;
 }

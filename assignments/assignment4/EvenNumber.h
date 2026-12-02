@@ -1,13 +1,13 @@
 /*
-* Onur Onel
-* Student Number: 0865803
-* Student Email: onuronel@trentu.ca
-* Date: 2025-03-19
-*
-* This header file defines the EvenNumber class, which represents an even integer.
-* The class provides functionality to retrieve the current even number,
-* and finds the next and previous even numbers in sequence.
-*/
+ * Onur Onel
+ * Student Number: 0865803
+ * Student Email: onuronel@trentu.ca
+ * Date: 2025-03-19
+ *
+ * This header file defines the EvenNumber class, which represents an even integer.
+ * The class provides functionality to retrieve the current even number,
+ * and finds the next and previous even numbers in sequence.
+ */
 
 #ifndef EVENNUMBER_H
 #define EVENNUMBER_H
@@ -21,7 +21,7 @@ class EvenNumber
 {
     int value; // Stores an even integer value
 
-public:
+  public:
     /*
      * Default Constructor Initializes the value to 0 by default.
      */

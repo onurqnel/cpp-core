@@ -14,14 +14,17 @@
  */
 using namespace std;
 
-// This class represents a simple bank account with basic functionalities such as deposit, withdrawal, and balance display.
+// This class represents a simple bank account with basic functionalities such as deposit, withdrawal, and balance
+// display.
 class BankAccount
 {
     double balance; // Private data member, hidden from external access!
 
-public:
+  public:
     // Constructor to initialize balance to 0
-    BankAccount() : balance(0.0){}
+    BankAccount() : balance(0.0)
+    {
+    }
 
     // Public member function to deposit money
     void deposit(const double amount)
@@ -55,8 +58,8 @@ public:
 int main()
 {
     BankAccount account;
-    account.deposit(1000.0); // Deposit money into the account
-    account.withdraw(200.0); // Withdraw money from the account
+    account.deposit(1000.0);  // Deposit money into the account
+    account.withdraw(200.0);  // Withdraw money from the account
     account.displayBalance(); // Display the current balance
     return 0;
 }

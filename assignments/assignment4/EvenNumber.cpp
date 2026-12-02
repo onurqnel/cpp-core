@@ -1,17 +1,17 @@
 /*
-* Onur Onel
-* Student Number: 0865803
-* Student Email: onuronel@trentu.ca
-* Date: 2025-03-19
-*
-* Description:
-* This source file implements the EvenNumber class, which represents an even integer.
-* It includes constructors to initialize the value, methods to retrieve the current value,
-* and functions to find the next and previous even numbers.
-*/
+ * Onur Onel
+ * Student Number: 0865803
+ * Student Email: onuronel@trentu.ca
+ * Date: 2025-03-19
+ *
+ * Description:
+ * This source file implements the EvenNumber class, which represents an even integer.
+ * It includes constructors to initialize the value, methods to retrieve the current value,
+ * and functions to find the next and previous even numbers.
+ */
 
-#include <iostream>
 #include "EvenNumber.h"
+#include <iostream>
 
 using namespace std;
 

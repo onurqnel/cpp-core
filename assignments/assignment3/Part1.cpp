@@ -15,10 +15,10 @@ using namespace std;
 // Represents a rational number as a fraction
 class Rational
 {
-    int numerator; // Stores the numerator of the fraction, private by default.
+    int numerator;   // Stores the numerator of the fraction, private by default.
     int denominator; // Stores the denominator of the fraction, private by default.
 
-public:
+  public:
     // Constructor with default values. It sets the numerator and denominator.
     // If no values are provided, the rational number defaults to 0/1 (0).
     Rational(const int n = 0, const int d = 1) : numerator(n), denominator(d)
@@ -33,7 +33,7 @@ public:
 
     // Declare a friend function that can access private members
     // This function will compare two Rational objects
-    friend bool isGreater(const Rational& r1, const Rational& r2);
+    friend bool isGreater(const Rational &r1, const Rational &r2);
 
     // Function to display the rational number in the format "numerator/denominator"
     void display() const
@@ -43,7 +43,7 @@ public:
 };
 
 // Define the friend function that compares two Rational objects
-bool isGreater(const Rational& r1, const Rational& r2)
+bool isGreater(const Rational &r1, const Rational &r2)
 {
     // Multiply across the fractions and compare the products
     return r1.numerator * r2.denominator > r2.numerator * r1.denominator;

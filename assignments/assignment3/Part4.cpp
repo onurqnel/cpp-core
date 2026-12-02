@@ -1,20 +1,20 @@
 #include <iostream>
 /*
-* Onur Onel
-* Student Number: 0865803
-* Student Email: onuronel@trentu.ca
-* Date: 2025-03-07
-*/
+ * Onur Onel
+ * Student Number: 0865803
+ * Student Email: onuronel@trentu.ca
+ * Date: 2025-03-07
+ */
 using namespace std;
 
 // Class representing a student with name, faculty, and student number
 class student
 {
     char student_name[20] = {}; // Student's name
-    char faculty[20] = {}; // Faculty name
-    int student_num = 0; // Student's number
+    char faculty[20] = {};      // Faculty name
+    int student_num = 0;        // Student's number
 
-public:
+  public:
     // Function to read student details from the user
     void read_data()
     {

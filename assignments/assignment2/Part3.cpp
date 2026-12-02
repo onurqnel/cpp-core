@@ -1,26 +1,26 @@
-#include <iostream>
 #include <fstream>
+#include <iostream>
 #include <vector>
 /*
-* Onur (Honor) Onel
-* Student Number: 0865803
-* Student Email: onuronel@trentu.ca
-* Date: 2025-02-09
-*
-* Part 3
-* Modify the program such that the program writes the output to a file called output.txt, instead of
-* displaying it.
-*/
+ * Onur (Honor) Onel
+ * Student Number: 0865803
+ * Student Email: onuronel@trentu.ca
+ * Date: 2025-02-09
+ *
+ * Part 3
+ * Modify the program such that the program writes the output to a file called output.txt, instead of
+ * displaying it.
+ */
 using namespace std;
 
 int main()
 {
-    ifstream inputFile; // Input file stream to read data from a file
+    ifstream inputFile;  // Input file stream to read data from a file
     ofstream outputFile; // Output file stream to write data to a file
-    string fileName; // Variable to store the name of the input file
+    string fileName;     // Variable to store the name of the input file
 
     int num = 0, sum = 0, squareSum = 0; // Variables to store current number, sum, and sum of squares
-    vector<int> numbers; // Vector to store all the numbers read from the file
+    vector<int> numbers;                 // Vector to store all the numbers read from the file
 
     // Ask user to enter the name of the input file
     cout << "Please enter the file name: ";
@@ -45,8 +45,8 @@ int main()
     if (numbers.empty())
     {
         cout << "Error: Input file is empty." << endl; // Display error message if no data is found
-        inputFile.close(); // Close the input file
-        return 1; // Exit the program with an error code
+        inputFile.close();                             // Close the input file
+        return 1;                                      // Exit the program with an error code
     }
 
     // Close the input file after reading all numbers
@@ -62,21 +62,21 @@ int main()
     }
 
     outputFile << "The numbers are: ";
-    for (int i = 0; i < numbers.size(); i++)
+    for (size_t i = 0; i < numbers.size(); i++)
     {
         outputFile << numbers[i] << " "; // Write each number to the output file
-        sum += numbers[i]; // Add each number to the sum
+        sum += numbers[i];               // Add each number to the sum
     }
 
-    int avg = sum / numbers.size(); // Calculate the average of the numbers
+    int avg = sum / numbers.size();                    // Calculate the average of the numbers
     outputFile << "\nAverage of the numbers: " << avg; // Write the average to the output file
 
     // Write the square of each number and calculate the sum of squares
     outputFile << "\nSquare of the numbers: ";
-    for (int i = 0; i < numbers.size(); i++)
+    for (size_t i = 0; i < numbers.size(); i++)
     {
         outputFile << numbers[i] * numbers[i] << " "; // Write the square of each number to the output file
-        squareSum += numbers[i] * numbers[i]; // Add the square of each number to the sum of squares
+        squareSum += numbers[i] * numbers[i];         // Add the square of each number to the sum of squares
     }
 
     outputFile << "\nSum of squares: " << squareSum; // Write the sum of squares to the output file
