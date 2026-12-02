@@ -2,7 +2,6 @@
 
 23 small, self-contained C++ programs covering the core of the language: memory management, OOP, templates/STL, file I/O and hand-written data structures.
 
-Written as coursework for **COIS 2040H (Winter 2025)** at Trent University. I am the sole author. The course outline is in [docs/](docs/).
 
 ## What this shows
 
@@ -16,9 +15,6 @@ Written as coursework for **COIS 2040H (Winter 2025)** at Trent University. I am
 | File and stream I/O, parsing delimited records | [`assignments/assignment2`](assignments/assignment2/), [`Employee.cpp`](assignments/assignment5/Employee.cpp), [`labs/03-file-io`](labs/03-file-io/Lab3.cpp) |
 | `std::vector`, arrays, pointers | [`labs/04-arrays`](labs/04-arrays/), [`labs/05-vectors`](labs/05-vectors/Lab5.cpp) |
 
-## My role
-
-Sole author of all code in this repository: implemented each lab and assignment from the course specification, then later reviewed them for warnings and memory safety (the fixes listed above).
 
 ## Notes
 
